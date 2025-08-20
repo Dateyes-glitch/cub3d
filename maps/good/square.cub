@@ -1,0 +1,13 @@
+NO textures/atxt.xpm
+SO textures/atxt.xpm
+WE textures/atxt.xpm
+EA ./textures/atxt.xpm
+
+F 120,70,10
+C 15,30,80
+
+11111
+10001
+10S01
+10001
+11111
